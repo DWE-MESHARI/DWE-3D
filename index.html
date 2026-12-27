@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>رحلة العميل المتكاملة — قاعة الأقواس التسعة</title>
+<meta name="claude:search" content="رحلة العميل في دار وإعمار: فيلا واحدة على ساحة دائرية في قلب الحي تمر بالمراحل التسع مع التمرير، من توقيع العقد إلى متابعة الطلبات.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#E9DFD0">
+<link rel="stylesheet" href="plinth.css">
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div id="logo" role="img" aria-label="دار وإعمار"></div>
+<main id="txt"></main>
+<nav id="nav"><button type="button" id="pv" aria-label="السابق"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button><button type="button" id="nx" aria-label="التالي"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" id="pl" aria-label="عرض تلقائي" aria-pressed="false"><svg viewBox="0 0 24 24"><path class="a" d="M8 5l11 7-11 7z"/><path class="b" d="M8 5v14M16 5v14"/></svg></button><button type="button" id="fs" aria-label="ملء الشاشة"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></nav>
+<nav id="map" aria-label="المراحل"></nav>
+<div id="veil"></div>
+<div id="bar"><i></i></div>
+<div id="sp"></div>
+<div id="load"><i></i></div>
+<noscript>يحتاج هذا العرض إلى JavaScript.</noscript>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+<script type="module">import {LOGO} from './js/logo.js'; document.querySelector('#logo').innerHTML=LOGO;</script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
